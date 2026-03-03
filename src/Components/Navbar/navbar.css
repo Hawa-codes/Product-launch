@@ -1,0 +1,52 @@
+.navbar {
+    height: 5rem;
+    width: 100vw;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1.9rem 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    top: 0;
+    z-index: 3;
+}
+
+.desktopMenuListItem {
+    margin: 1rem;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 14px;
+    position: sticky;
+    background: transparent;
+    border-radius: 2rem;
+}
+
+.desktopMenuListItem:hover {
+    color: #737373;
+}
+
+.desktopMenuBtn {
+    background: #485C11;
+    border: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border-radius: 2rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.desktopMenuImg {
+    margin-left: 0.4rem;
+    transition: transform 0.3s ease;
+}
+
+.desktopMenuBtn:hover {
+  background: #667648;
+}
+
+.desktopMenuBtn:hover .desktopMenuImg {
+  transform: translateY(-4px);
+}

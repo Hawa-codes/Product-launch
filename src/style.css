@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    background: transparent;
+    font-family : "Crimson Text:Regular", sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: black;
+    overflow: hidden;
+    overflow-y: scroll;
+}
